@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galeri proyek Khoirun Adiazzafirah dengan filter kategori interaktif: Ketahanan Pangan, Operator Python, JavaScript Project, dan Website Portofolio Lanjutan.">
+    <meta property="og:title" content="Proyek | Portofolio Khoirun Adiazzafirah">
+    <meta property="og:description" content="Kumpulan proyek pemrograman dan tugas sekolah Khoirun Adiazzafirah dilengkapi filter kategori dan detail interaktif.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="java-coding-best-practices-1024x683.jpg">
+    <meta property="og:locale" content="id_ID">
+
+    <title>Proyek | Portofolio Khoirun Adiazzafirah</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("portfolio-theme");
+                if (saved === "light" || (!saved && window.matchMedia("(prefers-color-scheme: light)").matches)) {
+                    document.documentElement.setAttribute("data-theme", "light");
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Port<span>folio</span>
+        </a>
+
+        <nav class="navbar" id="primary-nav" aria-label="Navigasi Utama">
+            <a href="index.html">Beranda</a>
+            <a href="about.html">Tentang Saya</a>
+            <a href="projects.html" class="active" aria-current="page">Proyek</a>
+            <a href="certificates.html">Sertifikat</a>
+            <a href="contact.html">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Aktifkan mode terang" aria-pressed="false" title="Ganti mode terang/gelap">
+                <i class="bx bx-sun" aria-hidden="true"></i>
+            </button>
+
+            <button type="button" class="menu-icon" id="menu-icon" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav">
+                <i class="bx bx-menu" aria-hidden="true"></i>
+            </button>
+        </div>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main id="main-content">
+
+        <!-- ================= PORTFOLIO ================= -->
+
+        <section class="portfolio page-top" id="portfolio">
+
+            <h1 class="heading">
+                My <span>Projects</span>
+            </h1>
+
+            <p class="section-subtitle">
+                Pilih kategori untuk menyaring proyek, lalu klik kartu proyek untuk melihat detail lengkapnya.
+            </p>
+
+            <!-- FILTER BUTTONS -->
+            <div class="filter-controls" role="group" aria-label="Filter kategori proyek">
+                <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Semua</button>
+                <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+                <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+                <button type="button" class="filter-btn" data-filter="soft-skill" aria-pressed="false">Soft Skill</button>
+            </div>
+
+            <p class="filter-count" id="filter-count" aria-live="polite">
+                Menampilkan 4 dari 4 proyek
+            </p>
+
+            <div class="portfolio-container">
+
+                <!-- PROJECT 1 -->
+                <article class="portfolio-box" data-category="soft-skill" data-category-label="Soft Skill">
+
+                    <img src="p1.jpg" alt="Dokumentasi proyek Ketahanan Pangan kegiatan bertani">
+
+                    <div class="portfolio-caption">
+                        <span class="project-tag">Soft Skill</span>
+                        <h2>Ketahanan Pangan</h2>
+                    </div>
+
+                    <div class="portfolio-layer">
+
+                        <h3>Ketahanan Pangan</h3>
+
+                        <p>
+                            Ini adalah project ketahan pangan yang di berikan guru saya agar saya mempunyai soft skill, Yaitu bertani.
+                        </p>
+
+                        <button type="button" class="project-link" aria-label="Lihat detail proyek Ketahanan Pangan">
+                            <i class="bx bx-link-external" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 2 -->
+                <article class="portfolio-box" data-category="python" data-category-label="Python">
+
+                    <img src="p2.jpg" alt="Cuplikan program Operator Python">
+
+                    <div class="portfolio-caption">
+                        <span class="project-tag">Python</span>
+                        <h2>Operator Python</h2>
+                    </div>
+
+                    <div class="portfolio-layer">
+
+                        <h3>Operator Python</h3>
+
+                        <p>
+                            Berikut adalah hasil tugas yang di berikan guru saya tentang membuat program operator di python.
+                        </p>
+
+                        <button type="button" class="project-link" aria-label="Lihat detail proyek Operator Python">
+                            <i class="bx bx-link-external" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 3 -->
+                <article class="portfolio-box" data-category="web" data-category-label="Web">
+
+                    <img src="java-coding-best-practices-1024x683.jpg" alt="Ilustrasi kode proyek JavaScript interaktif">
+
+                    <div class="portfolio-caption">
+                        <span class="project-tag">Web</span>
+                        <h2>JavaScript Project</h2>
+                    </div>
+
+                    <div class="portfolio-layer">
+
+                        <h3>JavaScript Project</h3>
+
+                        <p>
+                            Project sederhana menggunakan
+                            JavaScript untuk membuat website
+                            menjadi interaktif.
+                        </p>
+
+                        <button type="button" class="project-link" aria-label="Lihat detail proyek JavaScript Project">
+                            <i class="bx bx-link-external" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 4 -->
+                <article class="portfolio-box" data-category="web" data-category-label="Web">
+
+                    <img src="project-portfolio.svg" alt="Pratinjau Website Portofolio Lanjutan Khoirun Adiazzafirah">
+
+                    <div class="portfolio-caption">
+                        <span class="project-tag">Web</span>
+                        <h2>Website Portofolio Lanjutan</h2>
+                    </div>
+
+                    <div class="portfolio-layer">
+
+                        <h3>Website Portofolio Lanjutan</h3>
+
+                        <p>
+                            Website portofolio multi-halaman responsif dengan HTML semantik, variabel CSS, mode terang/gelap, filter proyek, dan validasi formulir.
+                        </p>
+
+                        <button type="button" class="project-link" aria-label="Lihat detail proyek Website Portofolio Lanjutan">
+                            <i class="bx bx-link-external" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            Copyright &copy; 2026 Khoirun Adiazzafirah. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+            <a href="https://github.com/zafirahadiaz-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/khoirun-adiazzafirah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="contact.html">Kontak</a>
+        </div>
+
+        <a href="#top" class="footer-icon" aria-label="Kembali ke atas">
+            <i class="bx bx-up-arrow-alt" aria-hidden="true"></i>
+        </a>
+
+    </footer>
+
+    <!-- ================= PROJECT MODAL ================= -->
+
+    <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="project-modal-content">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Tutup detail proyek">
+                <i class="bx bx-x" aria-hidden="true"></i>
+            </button>
+            <img src="" alt="" id="modal-img">
+            <span class="project-tag" id="modal-category"></span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
